@@ -1,0 +1,236 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b0b0b;
+    color: white;
+}
+
+header {
+    width: 100%;
+    padding: 22px 8%;
+    background: #111;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+header h2 {
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #ddd;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #c5a4d8;
+}
+
+.inicio {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 8%;
+    background: linear-gradient(135deg, #17101e, #090909);
+}
+
+.inicio-conteudo {
+    max-width: 750px;
+}
+
+.inicio-conteudo > p:first-child {
+    color: #c5a4d8;
+    letter-spacing: 4px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.inicio h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.inicio-conteudo > p {
+    color: #ccc;
+    line-height: 1.7;
+}
+
+.botoes {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.botoes a {
+    padding: 13px 25px;
+    border: 1px solid #c5a4d8;
+    border-radius: 25px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.botoes a:hover {
+    background: #c5a4d8;
+    color: #111;
+}
+
+.pessoa {
+    min-height: 100vh;
+    padding: 80px 8%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.harry {
+    background-image:
+        linear-gradient(rgba(5, 8, 18, 0.55), rgba(5, 8, 18, 0.75)),
+        url("imagens/hogwarts.jpg");
+}
+
+.vampiros {
+    background-image:
+        linear-gradient(rgba(12, 5, 15, 0.50), rgba(12, 5, 15, 0.75)),
+        url("imagens/diario-de-um-vampiro.jpg");
+}
+
+.conteudo {
+    max-width: 850px;
+    margin: auto;
+}
+
+.subtitulo {
+    color: #d5b4e8;
+    font-size: 13px;
+    letter-spacing: 4px;
+    margin-bottom: 18px;
+}
+
+.pessoa h1 {
+    font-size: 48px;
+    margin-bottom: 12px;
+}
+
+.pessoa h2 {
+    font-size: 22px;
+    color: #d5b4e8;
+    margin-bottom: 15px;
+    font-weight: normal;
+}
+
+.pessoa h3 {
+    font-size: 22px;
+    color: #d5b4e8;
+    margin-top: 35px;
+    margin-bottom: 15px;
+}
+
+.pessoa p {
+    color: #eee;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.pessoa ul {
+    padding-left: 25px;
+    line-height: 2;
+    color: #eee;
+}
+
+.tecnologias {
+    display: flex;
+    gap: 25px;
+    margin-top: 20px;
+    align-items: center;
+}
+
+.tecnologias img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    transition: 0.3s;
+}
+
+.tecnologias img:hover {
+    transform: translateY(-5px);
+}
+
+.voltar,
+.proxima {
+    display: inline-block;
+    margin-top: 40px;
+    margin-right: 12px;
+    padding: 12px 22px;
+    border: 1px solid #c5a4d8;
+    border-radius: 25px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.voltar:hover,
+.proxima:hover {
+    background: #c5a4d8;
+    color: #111;
+}
+
+footer {
+    background: #101010;
+    text-align: center;
+    padding: 25px;
+    color: #aaa;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+        font-size: 13px;
+    }
+
+    .inicio h1,
+    .pessoa h1 {
+        font-size: 35px;
+    }
+
+    .pessoa {
+        padding: 55px 7%;
+        background-attachment: scroll;
+    }
+
+    .tecnologias img {
+        width: 45px;
+        height: 45px;
+    }
+}
